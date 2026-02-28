@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATATHON 2026 — Tamil Thai Vazhthu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="presentation-body">
+
+    <canvas id="particleCanvas"></canvas>
+
+    <nav class="nav-bar presentation-nav">
+        <div class="nav-bar__logo">EVENT PRESENTATION</div>
+        <div class="nav-bar__links">
+            <a href="index.html" class="nav-bar__link">← Back to Home</a>
+        </div>
+    </nav>
+
+    <main class="presentation-container">
+        <div class="slide-container">
+            <div class="slide-video reveal">
+                <h1 class="slide-title gradient-text">Prayer Song - Tamil Thai Vazhthu</h1>
+                <p class="slide-subtitle">Performed by I Year Data Science Students</p>
+                <div class="video-wrapper">
+                    <!-- OPTION 1: HTML5 Video Player (Recommended - No Ads) -->
+                    <!-- Place your video file in the folder and change the src below if needed -->
+                    <video id="tamil-song-video" controls width="100%" height="100%"
+                        style="position: absolute; top: 0; left: 0; border-radius: var(--radius); background: #000;">
+                        <source src="tamil-thai-vazhthu.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <!-- OPTION 2: YouTube iframe Embed (Has Ads) -->
+                    <!-- To use this instead, remove Option 1 above and uncomment the iframe below -->
+                    
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/vCqr5kd3uJw?si=k5i5B0GP0twkHetC"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="presentation-controls reveal">
+            <a href="index.html" class="nav-btn">← Prev</a>
+            <div class="slide-indicator">1 / 9</div>
+            <a href="welcome.html" class="nav-btn nav-btn--primary">Next: Welcome Address →</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

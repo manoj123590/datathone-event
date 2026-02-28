@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Winners — DATATHON 2026</title>
+    <meta name="description"
+        content="Winners of all events at DATATHON 2026 — Quiz Competition, Paper Presentation, Treasure Hunt, Digital Post Making, and Debugging." />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Confetti Overlay -->
+    <canvas id="confettiCanvas"></canvas>
+
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-bar__logo">DATATHON 2026</div>
+        <div class="nav-bar__links">
+            <a href="index.html" class="nav-bar__link">Home</a>
+            <a href="#" class="nav-bar__link nav-bar__link--active">Winners</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="winners-page">
+
+            <!-- Header -->
+            <div class="winners-page__header">
+                <h1 class="winners-page__title">🏆 DATATHON 2026 Winners</h1>
+                <p class="winners-page__subtitle">DRBCCC Hindu College — Department of Data Science</p>
+            </div>
+
+            <!-- Event Tabs -->
+            <div class="event-tabs" id="eventTabs">
+                <button class="event-tab event-tab--active" data-event="quiz">
+                    <span class="event-tab__icon">📝</span>Quiz Competition
+                </button>
+                <button class="event-tab" data-event="paper">
+                    <span class="event-tab__icon">📄</span>Paper Presentation
+                </button>
+                <button class="event-tab" data-event="treasure">
+                    <span class="event-tab__icon">🗺️</span>Treasure Hunt
+                </button>
+                <button class="event-tab" data-event="poster">
+                    <span class="event-tab__icon">🎨</span>Digital Post Making
+                </button>
+                <button class="event-tab" data-event="debug">
+                    <span class="event-tab__icon">🐛</span>Debugging
+                </button>
+            </div>
+
+            <!-- Current Event Label -->
+            <p class="current-event-label" id="currentEventLabel">Quiz Competition</p>
+
+            <!-- Winner Card (dynamically rendered) -->
+            <div class="winner-card" id="winnerCard">
+                <!-- Badge -->
+                <div class="winner-card__badge" id="winnerBadge">1ST PRIZE</div>
+
+                <div class="winner-card__content">
+                    <!-- Photo Section (Left) -->
+                    <div class="winner-card__photo-section" id="winnerPhotoContainer">
+                        <!-- Photos injected dynamically by JS -->
+                    </div>
+
+                    <!-- Details Section (Right) -->
+                    <div class="winner-card__info-section">
+                        <h2 class="winner-card__name" id="winnerName">Student Name</h2>
+                        <p class="winner-card__detail" id="winnerClass">Class: <span>III B.Sc Data Science</span></p>
+                        <p class="winner-card__detail" id="winnerDept">Department: <span>Data Science</span></p>
+                        <p class="winner-card__congrats" id="winnerCongrats">"Congratulations!"</p>
+                        <span class="winner-card__trophy" id="winnerTrophy">🥇</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="winner-nav" id="winnerNav">
+                <button class="winner-nav__btn" id="prevBtn" disabled>
+                    ← Prev
+                </button>
+                <div class="winner-nav__dots" id="navDots">
+                    <!-- Dots generated dynamically by JS -->
+                </div>
+                <button class="winner-nav__btn" id="nextBtn">
+                    Next →
+                </button>
+            </div>
+
+            <!-- Continue Presentation Button -->
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="vote-of-thanks.html" class="cta-btn reveal"
+                    style="background: linear-gradient(135deg, #a855f7, #7e22ce); border-color: rgba(168, 85, 247, 0.4); box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);">
+                    Continue to Vote of Thanks →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        &copy; 2026 DRBCCC Hindu College — Data Science Department. Built with ❤️ for DATATHON.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
